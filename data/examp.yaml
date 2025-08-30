@@ -1,0 +1,46 @@
+gal_id: 8861 #Id used to save 
+z: 3.1695 # redshift of galaxy
+output_dir: '/Users/timothymiller/Documents/Current/Projects/rsv_sp/data/results/' #Results and log file will be saved here
+time_bin_edges: [0.05,0.1,0.3,1.] # In Gyr, starts at time of obs and ends at beginning of the Universe, implies N+1 bins
+ssp_data_loc: '/Users/timothymiller/Documents/Resources/packages/dsps/templates/ssp_data_fsps_v3.2_lgmet_age.h5'
+zpt: 28.9
+cosmo_params: # Optional, if none will defualt to WMAP 9
+  Om0: 0.2865
+  w0: -1.0
+  wa: 0.0
+  h: 0.6932
+
+data:
+  - filter: 'jwst_f090w' # Must match name in SEDpy
+    img:
+      file: '../data/example_cutouts/8861/f090w.fits' # Fits file of the image
+      ext: 0 # ext, assumed to be 0 if nothing
+    rms:
+      file: '../data/example_cutouts/8861/f090w.fits'
+      ext: 1
+    psf:
+      file: '../data/psf/gds/epsf_v2_f090w.npy' # if ext is empty assumed to be and array or can be saved as numpy directory with `ext` being the key
+      ext: 'psf'
+
+  - filter: 'jwst_f150w' # Next filter, same format
+    img:
+      file: '../data/example_cutouts/8861/f150w.fits'
+      ext: 0
+    rms:
+      file: '../data/example_cutouts/8861/f150w.fits'
+      ext: 1
+    psf:
+      file: '../data/psf/gds/epsf_v2_f150w.npy'
+      ext: 'psf'
+
+  - filter: 'jwst_f200w'
+    img:
+      file: '../data/example_cutouts/8861/f200w.fits'
+      ext: 0
+    rms:
+      file: '../data/example_cutouts/8861/f200w.fits'
+      ext: 1
+    psf:
+      file: '../data/psf/gds/epsf_v2_f200w.npy'
+      ext: 'psf'
+

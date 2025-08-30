@@ -1,0 +1,29 @@
+[workspace]
+authors = ["tbmiller-astro <tim.miller@yale.edu>"]
+channels = ["conda-forge"]
+name = "rsv_sp"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.13.3,<3.14"
+numpy = ">=2.2.6,<3"
+scipy = ">=1.15.2,<2"
+astropy = ">=7.0.2,<8"
+matplotlib = ">=3.10.3,<4"
+ipython = ">=9.2.0,<10"
+jupyter = ">=1.1.1,<2"
+jax = ">=0.5.3,<0.6"
+numpyro = ">=0.18.0,<0.19"
+dsps = ">=0.4.3,<0.5"
+photutils = ">=2.2.0,<3"
+arviz = ">=0.21.0,<0.22"
+pandas = ">=2.2.3,<3"
+loguru = ">=0.7.3,<0.8"
+
+[pypi-dependencies]
+pysersic = { path = "/Users/timothymiller/Documents/Resources/packages/pysersic/pysersic", editable = true }
+flowjax = ">=17.1.2, <18"
+astro-sedpy = ">=0.4.0, <0.5"
